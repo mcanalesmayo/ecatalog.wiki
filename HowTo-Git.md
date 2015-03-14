@@ -1,1 +1,1 @@
-# Manual de uso de Git en el proyecto
+## Manual de uso de Git en el proyecto
